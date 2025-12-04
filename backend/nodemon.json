@@ -1,0 +1,9 @@
+{
+  "watch": ["*.ts", "**/*.ts"],
+  "ext": "ts,json",
+  "ignore": ["node_modules", "dist"],
+  "execMap": {
+    "ts": "tsx"
+  }
+}
+
